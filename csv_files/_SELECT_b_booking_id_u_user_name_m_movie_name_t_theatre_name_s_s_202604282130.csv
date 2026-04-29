@@ -1,0 +1,3 @@
+"booking_id","user_name","movie_name","theatre_name","show_date","show_time","seat_number","payment_status"
+1,Vaishnavi,Avengers,PVR Forum,"2026-04-30","18:00:00",A1,Paid
+1,Vaishnavi,Avengers,PVR Forum,"2026-04-30","18:00:00",A2,Paid
